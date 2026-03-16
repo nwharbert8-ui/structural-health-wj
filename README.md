@@ -1,6 +1,6 @@
 # Structural Health Monitoring via Weighted Jaccard (WJ) Analysis
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.[ZENODO_DOI].svg)](https://doi.org/10.5281/zenodo.[ZENODO_DOI])
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19055206.svg)](https://doi.org/10.5281/zenodo.19055206)
 
 **Author:** Drake H. Harbert (D.H.H.)
 **Affiliation:** Inner Architecture LLC, Canton, OH
